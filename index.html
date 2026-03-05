@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Dashboard Project</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1 class="main-title">JavaScript API Dashboard</h1>
+  <div class="grid-container">
+    <section class="grid-item" id="dog-api">
+      <h2>🐕 Random Dog</h2>
+      <button id="btn-dog" onclick="getDogImage">Get Dog</button>
+      <div class="output" id="container-dog"></div>
+    </section>
+
+    <section class="grid-item" id="cat-api">
+      <h2>🐈‍⬛ Random Cat</h2>
+      <button id="btn-cat" onclick="getCatImage"id=btn-cat>Get Cat Fun Facts</button>
+      <div class="output" id="container-cat"></div>
+    </section>
+
+    <section class="grid-item" id="weather-api">
+      <h2>☀️ Weather Info</h2>
+      <button id=btn-weather onclick="getWeather">Get Weather</button>
+      <div class="output" id="container-weather"></div>
+    </section>
+
+    <section class="grid-item" id="currency-api">
+      <h2>💱 Currency Rates</h2>
+      <button id="btn-currency" onclick="getRates">Get Rates</button>
+      <div class="output" id="container-currency"></div>
+    </section>
+
+    <section class="grid-item" id="movies-api">
+      <h2>🎮 Trending Movies</h2>
+      <button id="btn-movies" onclick="getMovie">Get Movies</button>
+      <div class="output" id="container-movies"></div>
+    </section>
+
+    <section class="grid-item" id="github-api">
+      <h2>🧑‍💻 GitHub User</h2>
+      <button id="btn-gitUser" onclick="getgihubUser">Git User</button>
+      <div class="output" id="container-githubuser"></div>
+    </section>
+
+    <section class="grid-item" id="joke-api">
+      <h2>🤣 Random Joke</h2>
+      <button id="btn-joke" onclick="getjoke()">Get Joke</button>
+      <div class="output" id="container-joke"></div>
+    </section>
+
+    <section class="grid-item" id="public-api">
+      <h2>📚 Public APIs</h2>
+      <button id="btn-pubicapi"onclick="">Show One</button>
+      <div class="output" id="container-publicapi"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
